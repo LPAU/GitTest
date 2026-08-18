@@ -1,0 +1,26 @@
+                       Camrose master file - Jenner compatibility bundle (synthetic sample rows)
+
+MunicipalityCode                                       MunicipalName            RollNumber                                  AsseName                                      City   Prov  TotalTaxable  PropClass
+0049              Camrose                                                           100001  Smith Residence                           Camrose                                   AB          150,000        100
+0049              Camrose                                                           100002  Jones Farm                                Camrose                                   AB          410,000        200
+0049              Camrose                                                           100003  Lee Commercial Plaza                      Camrose                                   AB          275,000        300
+0049              Camrose                                                           100004  Patel Residence                           Camrose                                   AB          175,000        101
+0049              Camrose                                                           100005  Nguyen Farm                               Camrose                                   AB          285,000        201
+0049              Camrose                                                           100006  Brown Residence                           Camrose                                   AB          160,000        100
+0049              Camrose                                                           100007  Klein Vacant Lot                          Camrose                                   AB           90,000        105
+0049              Camrose                                                           100008  Garcia Retail Centre                      Camrose                                   AB          410,000        301
+0049              Camrose                                                           100009  Wilson Residence                          Camrose                                   AB          185,000        102
+0049              Camrose                                                           100010  Kowalski Farm                             Camrose                                   AB          395,000        202
+
+                                    Assessment totals by category (synthetic sample)
+
+                                                  The MEANS Procedure
+
+ Variable                       Sum        N
+ -------------------------------------------
+ Residential         760000.0000000       10
+ NonResidential      685000.0000000       10
+ TotalFarmland      1090000.0000000       10
+ TotalTaxable       2535000.0000000       10
+ -------------------------------------------
+

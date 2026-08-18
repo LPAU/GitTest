@@ -1,0 +1,9 @@
+                 Camrose Asset dedup (last roll-history row per municipal_roll_nbr) - synthetic sample
+
+municipal_roll_nbr  ap_identifier  asmnt_roll_type_code  ASMNT_ROLL_DATE  predom_actual_use_desc  total_ap_asmnt
+            700101  AP10001        RANN                       06/30/2016  Single Family Dwelling          320000
+            700102  AP10002        ANN                        01/15/2016  Cultivated Farmland             410000
+            700103  AP10003        ANN                        01/15/2016  Retail Plaza                    275000
+            700104  AP10004        RANN                       09/01/2016  Single Family Dwelling          175000
+            700105  AP10005        ANN                        01/15/2016  Cultivated Farmland             285000
+

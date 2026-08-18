@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to V7.
+NOTE: DATA WORK.camrose_49
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote WORK.camrose_49 (10 rows, 42 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=WORK.camrose_49
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

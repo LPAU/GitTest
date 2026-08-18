@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_camrose_import",
+  "source_file": "Muniware.sas",
+  "source_blob_sha": "000ac837a489a5e6cac3e13add1a88c2a0390863",
+  "source_commit": "6216909dfd0fd9db1bfda1ad32615cd234c0359c",
+  "notes": "Adapted the Camrose/Serenic master-file import DATA step (informat/format/input layout copied verbatim from Muniware.sas) to read a small synthetic inline DATALINES block matching the script's own 42-column schema instead of the hardcoded C:\\_LOCALdata\\...\\Muniware\\&file1..xlsx path; dropped the Oracle libname/PROC SQL block (external DB, hardcoded credentials) and the trailing duplicate PROC IMPORT on the same xlsx (not adaptable to inline data). Added a PROC PRINT + PROC MEANS to surface visible output. One adaptation was required to work around a Jenner bug: the original INPUT statement's inline 'QuadPortion $10.' explicit informat, combined with DSD-delimited list input, caused Jenner to read past the field's comma delimiter into three subsequent fields (see set/ regression test filed for this). Reverted that one field to plain list input ('QuadPortion $') relying on the DATA step's own already-declared 'informat QuadPortion $10.;' statement, which is unchanged from the original script and produces the same read width."
+}
