@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T23:15:27Z",
+  "_captured_run_id": "r_760365effef44f15a19b72f757bc234f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote WORK.camrose_49 (10 rows, 42 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 8 variables",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

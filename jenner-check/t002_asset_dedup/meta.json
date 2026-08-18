@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_asset_dedup",
+  "source_file": "Muniware.sas",
+  "source_blob_sha": "000ac837a489a5e6cac3e13add1a88c2a0390863",
+  "source_commit": "6216909dfd0fd9db1bfda1ad32615cd234c0359c",
+  "notes": "Adapted the AUC-code dedup step: PROC SORT by municipal_roll_nbr/ASMNT_ROLL_DATE followed by a DATA step keeping only the last row per municipal_roll_nbr (by-group dedup, 'if last.municipal_roll_nbr;'), dropping asmnt_eff_date, and deleting fully-missing rows -- all copied unmodified from Muniware.sas. Replaced the upstream Oracle PROC SQL block (libname ASSET oracle ... path=ASSET_P.MA.GOV.AB.CA with hardcoded credentials) with a small inline DATALINES block carrying the same 19 columns the original SELECT list names, including two intentionally duplicated municipal_roll_nbr values (ANN + RANN roll-history pairs) so the dedup logic has something to dedup. Date fields use a colon-modified informat (':mmddyy10.') rather than a bare width informat, since a bare width informat under a delimited INFILE is a separate known Jenner issue already covered elsewhere and not what this bundle is testing."
+}

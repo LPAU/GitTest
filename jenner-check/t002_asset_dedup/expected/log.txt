@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Basic_49
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote Basic_49 (7 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Basic_49
+
+NOTE: Read 7 rows from Basic_49.
+NOTE: Wrote Basic_49 (7 rows, 19 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA Asset_49
+
+
+NOTE: Read 7 rows from Basic_49.
+NOTE: Wrote Asset_49 (5 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Asset_49
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
